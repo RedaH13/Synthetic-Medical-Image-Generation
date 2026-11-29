@@ -45,14 +45,14 @@ Le découpage officiel (`train` / `val` / `test`) est strictement conservé afin
 
 | ID | Nom du dossier (Classe) | Description clinique | Train | Val | Test | Total |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **0** | `actinic_keratoses` | Kératoses actiniques et carcinome intraépithélial | 228* | 33 | 66 | - |
-| **1** | `basal_cell_carcinoma` | Carcinome basocellulaire | 359 | 52 | 103 | - |
-| **2** | `benign_keratosis` | Lésions bénignes de type kératose | 769 | 110 | 220 | - |
-| **3** | `dermatofibroma` | Dermatofibrome (**Classe rare**) | 80 | 12 | 23 | - |
-| **4** | `melanoma` | Mélanome | 779 | 111 | 223 | - |
-| **5** | `melanocytic_nevi` | Nævus mélanocytaires (**Classe majoritaire**) | 4693 | 671 | 1341 | - |
-| **6** | `vascular_lesions` | Lésions vasculaires (**Classe rare**) | 99 | 14 | 23 | - |
-| **Total** | | | **~7 007** | **~1 003** | **~2 005** | **10 015** |
+| **0** | `actinic_keratoses` | Kératoses actiniques et carcinome intraépithélial | 228 | 33 | 66 | 327 |
+| **1** | `basal_cell_carcinoma` | Carcinome basocellulaire | 359 | 52 | 103 | 514 |
+| **2** | `benign_keratosis` | Lésions bénignes de type kératose | 769 | 110 | 220 | 1099 |
+| **3** | `dermatofibroma` | Dermatofibrome (**Classe rare**) | 80 | 12 | 23 | 115 |
+| **4** | `melanocytic_nevi` | Nævus mélanocytaires (**Classe majoritaire**) | 4693 | 671 | 1341 | 6705 |
+| **5** | `melanoma` | Mélanome | 779 | 111 | 223 | 1113 |
+| **6** | `vascular_lesions` | Lésions vasculaires (**Classe rare**) | 99 | 14 | 23 | 136 |
+| **Total** | | | **7 007** | **1 003** | **1 999** | **10 009** |
 
 ## 4. Règles d'Utilisation et Protocole Expérimental
 

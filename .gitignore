@@ -1,2 +1,7 @@
 data/DermaMNIST.zip
 data/DermaMNIST/
+data/test/
+data/train/
+data/val/
+
+data/results/
