@@ -4,4 +4,11 @@ data/test/
 data/train/
 data/val/
 
-data/results/
+data/results/baseline_results_128.zip
+data/results/01_real_samples_grid.png
+data/results/baseline/baseline_resnet18_128.pt
+data/results/baseline/baseline_test_metrics.csv
+
+
+results/cvae_results_128.zip
+results/cvae/cvae_dermamnist_128.pt
