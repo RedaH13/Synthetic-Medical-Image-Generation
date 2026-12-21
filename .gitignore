@@ -12,3 +12,11 @@ data/results/baseline/baseline_test_metrics.csv
 
 results/cvae_results_128.zip
 results/cvae/cvae_dermamnist_128.pt
+
+results/cgan_results_128.zip
+results/cgan/cgan_dermamnist_128.pt
+
+results/tstr_privacy_results.zip
+results/tstr_privacy/privacy_nn_distances.csv
+
+demo/__pycache__/
